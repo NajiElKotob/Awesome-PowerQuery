@@ -135,6 +135,7 @@ Power Query is a data transformation and data preparation engine. Where the 'M'a
 * [Power Query Formatter](https://powerqueryformatter.com/) - Beautify your Power Query (M-Language) Code with Power Query Formatter 
 * [Power Query SDK](https://marketplace.visualstudio.com/items?itemName=Dakahn.PowerQuerySDK) - A Power Query language service for Visual Studio
 * [Power Query Source (SSIS)](https://docs.microsoft.com/en-us/sql/integration-services/data-flow/power-query-source)
+* [M-Functions](https://github.com/Softwaretrain/M-Functions) - Power Query functions for Persian (Jalali) dates, Iranian national codes, number to words and table reconciliation.
 
 -----
 
